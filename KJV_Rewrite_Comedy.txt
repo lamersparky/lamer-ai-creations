@@ -5,6 +5,8 @@ Section target: 4000 characters
 Delay between requests: 3 seconds
 Each section is sent as an independent request with fresh context.
 
+Prompt used:
+Summerize the source, and create a hillarious comedy from it.  Try not to succeed 666 Characters.
 
 
 ================================================================================
